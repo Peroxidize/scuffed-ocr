@@ -10,5 +10,9 @@
   "author": "",
   "license": "ISC",
   "packageManager": "pnpm@10.12.2",
-   "type": "module"
+  "type": "module",
+  "dependencies": {
+    "obs-websocket-js": "^5.0.7",
+    "ws": "^8.18.3"
+  }
 }
