@@ -1,0 +1,4 @@
+owocr
+"owocr[lens]"
+pillow
+watchdog
